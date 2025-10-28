@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T00:40:37 IST" name="parallel" finished-at="2025-10-28T00:41:01 IST" duration-ms="23548">
+    <groups>
+      <group name="Smoke">
+        <method signature="Logintest.validateUserloginWithValidcredentials()[pri:1, instance:testscript.Logintest@3b69e7d1]" name="validateUserloginWithValidcredentials" class="testscript.Logintest"/>
+        <method signature="Logintest.validateUserloginWithInValidusenamevalidpassword()[pri:2, instance:testscript.Logintest@3b69e7d1]" name="validateUserloginWithInValidusenamevalidpassword" class="testscript.Logintest"/>
+        <method signature="Logintest.validateUserloginWithInValidusenameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.Logintest@3b69e7d1]" name="validateUserloginWithInValidusenameInvalidpassword" class="testscript.Logintest"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-10-28T00:40:37 IST" name="Test1" finished-at="2025-10-28T00:40:56 IST" duration-ms="18883">
+      <class name="testscript.Logintest">
+        <test-method is-config="true" signature="intializebrowser(java.lang.String)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:38 IST" name="intializebrowser" finished-at="2025-10-28T00:40:42 IST" duration-ms="4513" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializebrowser -->
+        <test-method signature="validateUserloginWithValidcredentials()[pri:1, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:42 IST" name="validateUserloginWithValidcredentials" description="User is trying to login with valid credentials" finished-at="2025-10-28T00:40:45 IST" duration-ms="2444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserloginWithValidcredentials -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:45 IST" name="driverQuit" finished-at="2025-10-28T00:40:45 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validateUserloginWithValidcredentials status=SUCCESS method=Logintest.validateUserloginWithValidcredentials()[pri:1, instance:testscript.Logintest@3b69e7d1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="intializebrowser(java.lang.String)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:45 IST" name="intializebrowser" finished-at="2025-10-28T00:40:46 IST" duration-ms="1811" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializebrowser -->
+        <test-method signature="validateUserloginWithInValidusenamevalidpassword()[pri:2, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:46 IST" name="validateUserloginWithInValidusenamevalidpassword" description="User is trying to login with invalid username and valid password" finished-at="2025-10-28T00:40:47 IST" duration-ms="848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserloginWithInValidusenamevalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:47 IST" name="driverQuit" finished-at="2025-10-28T00:40:47 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validateUserloginWithInValidusenamevalidpassword status=SUCCESS method=Logintest.validateUserloginWithInValidusenamevalidpassword()[pri:2, instance:testscript.Logintest@3b69e7d1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="intializebrowser(java.lang.String)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:47 IST" name="intializebrowser" finished-at="2025-10-28T00:40:49 IST" duration-ms="1940" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializebrowser -->
+        <test-method signature="validateUserloginWithValidusenameinvalidpassword()[pri:3, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:49 IST" name="validateUserloginWithValidusenameinvalidpassword" description="User is trying to login with valid username and invalid password" finished-at="2025-10-28T00:40:50 IST" duration-ms="726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserloginWithValidusenameinvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:50 IST" name="driverQuit" finished-at="2025-10-28T00:40:50 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validateUserloginWithValidusenameinvalidpassword status=SUCCESS method=Logintest.validateUserloginWithValidusenameinvalidpassword()[pri:3, instance:testscript.Logintest@3b69e7d1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="intializebrowser(java.lang.String)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:50 IST" name="intializebrowser" finished-at="2025-10-28T00:40:52 IST" duration-ms="2018" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializebrowser -->
+        <test-method signature="validateUserloginWithInValidusenameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:52 IST" name="validateUserloginWithInValidusenameInvalidpassword" description="User is trying to login with invalid username and invalid password" data-provider="loginProvider" finished-at="2025-10-28T00:40:53 IST" duration-ms="941" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin22]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserloginWithInValidusenameInvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:53 IST" name="driverQuit" finished-at="2025-10-28T00:40:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validateUserloginWithInValidusenameInvalidpassword status=SUCCESS method=Logintest.validateUserloginWithInValidusenameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.Logintest@3b69e7d1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="intializebrowser(java.lang.String)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:53 IST" name="intializebrowser" finished-at="2025-10-28T00:40:56 IST" duration-ms="2728" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializebrowser -->
+        <test-method signature="validateUserloginWithInValidusenameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:56 IST" name="validateUserloginWithInValidusenameInvalidpassword" description="User is trying to login with invalid username and invalid password" data-provider="loginProvider" finished-at="2025-10-28T00:40:56 IST" duration-ms="796" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserloginWithInValidusenameInvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.Logintest@3b69e7d1]" started-at="2025-10-28T00:40:56 IST" name="driverQuit" finished-at="2025-10-28T00:40:56 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validateUserloginWithInValidusenameInvalidpassword status=SUCCESS method=Logintest.validateUserloginWithInValidusenameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.Logintest@3b69e7d1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+      </class> <!-- testscript.Logintest -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-10-28T00:40:56 IST" name="Test2" finished-at="2025-10-28T00:41:01 IST" duration-ms="4630">
+      <class name="testscript.HomeTest">
+        <test-method is-config="true" signature="intializebrowser(java.lang.String)[pri:0, instance:testscript.HomeTest@8c3b9d]" started-at="2025-10-28T00:40:56 IST" name="intializebrowser" finished-at="2025-10-28T00:40:58 IST" duration-ms="1930" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializebrowser -->
+        <test-method signature="validateUserLogout()[pri:0, instance:testscript.HomeTest@8c3b9d]" started-at="2025-10-28T00:40:58 IST" name="validateUserLogout" description="User is trying to logout from the webpage" finished-at="2025-10-28T00:41:01 IST" duration-ms="2688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserLogout -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.HomeTest@8c3b9d]" started-at="2025-10-28T00:41:01 IST" name="driverQuit" finished-at="2025-10-28T00:41:01 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validateUserLogout status=SUCCESS method=HomeTest.validateUserLogout()[pri:0, instance:testscript.HomeTest@8c3b9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+      </class> <!-- testscript.HomeTest -->
+    </test> <!-- Test2 -->
+  </suite> <!-- parallel -->
+</testng-results>
